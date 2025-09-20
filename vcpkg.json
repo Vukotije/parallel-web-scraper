@@ -1,0 +1,13 @@
+{
+  "name": "parallel-web-scraper",
+  "version": "0.1.0",
+  "dependencies": [
+    "cpr",
+    "nlohmann-json",
+    "gumbo",
+    {
+      "name": "tbb",
+      "default-features": false
+    }
+  ]
+}
