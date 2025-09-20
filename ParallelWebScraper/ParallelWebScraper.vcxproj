@@ -19,7 +19,20 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp" />
+    <ClCompile Include="src\Config.cpp" />
+    <ClCompile Include="src\HttpClient.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\HtmlParser.cpp" />
+    <ClCompile Include="src\util.cpp" />
+    <ClCompile Include="src\WebScraper.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Book.h" />
+    <ClInclude Include="include\Config.h" />
+    <ClInclude Include="include\HttpClient.h" />
+    <ClInclude Include="include\HtmlParser.h" />
+    <ClInclude Include="include\util.h" />
+    <ClInclude Include="include\WebScraper.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
@@ -45,7 +58,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>Intel(R) oneAPI DPC++ Compiler 2025</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">

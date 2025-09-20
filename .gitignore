@@ -3,6 +3,10 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
+#
+build/
+data/ 
+
 # User-specific files
 *.rsuser
 *.suo
@@ -364,3 +368,10 @@ FodyWeavers.xsd
 
 # Vcpkg
 vcpkg_installed/
+# VS Code settings
+.vscode/
+
+# Data files (input/output data - keep structure but ignore content)
+data/results.json
+data/*.json
+!data/.gitkeep
