@@ -1,0 +1,11 @@
+{
+  "inputFile": "data/urls.txt",
+  "baseUrl": "https://books.toscrape.com",
+  "outputFile": "data/results.json",
+  "maxRetries": 3,
+  "timeoutMs": 30000,
+  "retryDelayMs": 1000,
+  "maxConcurrency": 0,
+  "__comment__maxConcurrency": "0 = auto-detect CPU cores",
+  "autoDiscoverUrls": true
+}
